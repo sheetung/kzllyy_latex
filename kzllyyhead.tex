@@ -1,11 +1,10 @@
 % !TEX root = kzllyy_template.tex
 % !TEX program = xelatex
 % !TEX encoding = UTF-8
-%????latax???
+% LaTeX template preamble
 \documentclass[11pt,onecolumn,twoside]{kzllyy}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %  packages
-%    ?????????????????
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \usepackage{xeCJK}       % UTF-8 Chinese support without ctex class
 \setCJKmainfont{FandolSong-Regular}[BoldFont=FandolHei-Regular]
@@ -15,16 +14,16 @@
 \setCJKmonofont{FandolFang-Regular}
 \providecommand{\CJKglue}{}
 \usepackage{fancyhdr}
-\usepackage{amsmath,amsfonts,amssymb,graphicx}    % EPS ?????
-\usepackage{subfigure}   % ????????
-\usepackage{indentfirst} % ???????????????
-\usepackage{bm}          % ????е???????(??????\boldsymbol??
-\usepackage{multicol}    % ???????
-\usepackage{indentfirst} % ???????????
+\usepackage{amsmath,amsfonts,amssymb,graphicx}    % math fonts and graphics
+\usepackage{subfigure}   % subfigures
+\usepackage{indentfirst} % indent the first paragraph
+\usepackage{bm}          % bold math symbols
+\usepackage{multicol}    % multi-column layout
+\usepackage{indentfirst} % indent the first paragraph
 \IfFileExists{picins.sty}{\usepackage{picins}}{} % optional legacy package
-\usepackage{abstract}    % 2?????????????????????
-\usepackage{amsthm}      % ??????
-\usepackage{booktabs}    % ??????
+\usepackage{abstract}    % abstract formatting
+\usepackage{amsthm}      % theorem environments
+\usepackage{booktabs}    % three-line tables
 \usepackage{titlesec}
 \setmainfont{TeX Gyre Termes}
 \setsansfont{TeX Gyre Heros}
@@ -32,10 +31,10 @@
 \usepackage{wasysym}
 \usepackage[sort]{cite}
 %\def\citedash{$\sim$} % for creating cites like [3,4],[7~10]
-%\renewcommand{\theequation}{\thesection.\arabic{equation}}(?????????)
+%\renewcommand{\theequation}{\thesection.\arabic{equation}} % numbered by section
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %  lengths
-%    ????????????????????????????????????
+%  page layout lengths
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \usepackage{lettrine}
 \setlength{\voffset}{-25pt} \setlength{\topmargin}{0pt}
@@ -44,7 +43,7 @@
 \setlength{\evensidemargin}{-29pt}\setlength{\oddsidemargin}{0pt}
 \setlength{\parskip}{1pt} \setlength{\columnsep}{7mm}
 \setlength{\arraycolsep}{1pt}
-\renewcommand{\baselinestretch}{1.15} %?????м??
+\renewcommand{\baselinestretch}{1.15} % line spacing
 \setcounter{page}{1} \makeatletter
 \renewcommand\section{\@startsection {section}{1}{\z@}%
                                    {-1pt }%
@@ -110,7 +109,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% ????ü??????
+% page header/footer settings
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \fancypagestyle{plain}{ \fancyhf{}\vspace{15pt}
 \lhead{\footnotesize \quad 第~xx~卷 第~x~期\\

@@ -1,0 +1,38 @@
+{
+  "latex-workshop.latex.outDir": "%DIR%/build",
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk (XeLaTeX)",
+      "tools": [
+        "eps-to-pdf",
+        "latexmk-xelatex-build"
+      ]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "eps-to-pdf",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-Command",
+        "Get-ChildItem -LiteralPath '%DIR%/Figure' -Filter '*.eps' | ForEach-Object { $out = Join-Path $_.DirectoryName ($_.BaseName + '-eps-converted-to.pdf'); epstopdf $_.FullName --outfile=$out }"
+      ]
+    },
+    {
+      "name": "latexmk-xelatex-build",
+      "command": "latexmk",
+      "args": [
+        "-xelatex",
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ]
+    }
+  ]
+}
